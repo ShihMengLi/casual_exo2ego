@@ -91,7 +91,7 @@ def build_app(backend, *, cpu_offload=None):
         gr.Markdown(
             "# casual_exo2ego\nGenerate a first-person view from a third-person video.\n\n"
             "On an NVIDIA H200 GPU, the default **horsejump-high** example takes about **1 minute** "
-            "to detect people and **11 minutes** to generate the first-person video.",
+            "to detect people and **15 minutes** to generate the first-person video.",
             elem_id="demo-intro",
         )
         token = gr.State(value=None, time_to_live=3600, delete_callback=backend.discard_upload)

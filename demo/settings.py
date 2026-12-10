@@ -1,7 +1,7 @@
 """Generation settings shared by the browser interface and its worker."""
 import math
 
-DEMO_OUTPUT_SIZE = 512
+DEMO_OUTPUT_SIZE = 640
 DEMO_MIN_STEPS = 18
 DEMO_MAX_STEPS = 50
 DEMO_STEPS = 50
