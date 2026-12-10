@@ -1,0 +1,29 @@
+{
+  "schema": "casual_exo2ego_examples_v1",
+  "examples": [
+    {
+      "name": "parkour",
+      "video": "videos/parkour.mp4",
+      "track": 1,
+      "start_frame": 10,
+      "frames": 90,
+      "fps": 24
+    },
+    {
+      "name": "horsejump-high",
+      "video": "videos/horsejump-high.mp4",
+      "track": 1,
+      "start_frame": 0,
+      "frames": 39,
+      "fps": 24
+    },
+    {
+      "name": "dog-control",
+      "video": "videos/dog-control.mp4",
+      "track": 1,
+      "start_frame": 0,
+      "frames": 56,
+      "fps": 24
+    }
+  ]
+}

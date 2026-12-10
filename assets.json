@@ -1,0 +1,90 @@
+{
+  "schema": "casual_exo2ego_assets_v1",
+  "files": [
+    {
+      "path": "examples/videos/dog-control.mp4",
+      "bytes": 651681,
+      "sha256": "6d5fff1597a6ca5f516893191d28513599eac304d89ac34e18c2bdee39dc2e5b"
+    },
+    {
+      "path": "examples/videos/horsejump-high.mp4",
+      "bytes": 3895057,
+      "sha256": "10debec3cd8cdedcf2d8b94d53aace2642940ba89fa6efece50b2aa6cb48616d"
+    },
+    {
+      "path": "examples/videos/parkour.mp4",
+      "bytes": 11105842,
+      "sha256": "8cb1f1b0799715c8465f595f43f937f11805ca9e7af7f7886bab987b321008d4"
+    },
+    {
+      "path": "weights/body-models/smplx/SMPLX_NEUTRAL.npz",
+      "bytes": 108752058,
+      "sha256": "376021446ddc86e99acacd795182bbef903e61d33b76b9d8b359c2b0865bd992"
+    },
+    {
+      "path": "weights/body-models/smplx_vert_segmentation.json",
+      "bytes": 107038,
+      "sha256": "18e756af38fa90e8ebd625d0cbe45af1af1d1febfc08553e94869335c2b4bcd2"
+    },
+    {
+      "path": "weights/body/moge-2-vitl-normal/model.pt",
+      "bytes": 1323815904,
+      "sha256": "280741fd09bc3f403ccff9967784c2a391b52d2c0742ae3efdb21d9f90cc1a01"
+    },
+    {
+      "path": "weights/body/sam-3d-body-dinov3/assets/mhr_model.pt",
+      "bytes": 696110248,
+      "sha256": "352e271a6c42729c68554ceaea0c955e866970160c31e35506d782dc0f7377bc"
+    },
+    {
+      "path": "weights/body/sam-3d-body-dinov3/model.ckpt",
+      "bytes": 2109129346,
+      "sha256": "b5a2f9d305dd02626b967aa2e86021fba07065df66ce7a7e00ffb9664f150abf"
+    },
+    {
+      "path": "weights/body/sam-3d-body-dinov3/model_config.yaml",
+      "bytes": 1488,
+      "sha256": "1012fc3f39cb5e90e3f8fbadf7bded31604bfafdce0321d17a7c1a2d3f08b88d"
+    },
+    {
+      "path": "weights/body/sam3/sam3.pt",
+      "bytes": 3450062241,
+      "sha256": "9999e2341ceef5e136daa386eecb55cb414446a00ac2b55eb2dfd2f7c3cf8c9e"
+    },
+    {
+      "path": "weights/ego_adapter.safetensors",
+      "sha256": "bab72c9f26c8a3f2b7e10e06b33805283cbfd71716851ce2cddf5fdecb1c410b",
+      "bytes": 894737808
+    },
+    {
+      "path": "weights/h3/minimax_h3_dmd_ref2va_8step_turbo_pruned.safetensors",
+      "bytes": 2285989092,
+      "sha256": "693f41129785f31a820d32100b698cdcc42182c27c291f37f47d1ca5f38f5c20"
+    },
+    {
+      "path": "weights/h3/minimax_h3_ref2va_pruned_bf16.safetensors",
+      "bytes": 40225724176,
+      "sha256": "37c0da793e20ca735272ec2be655f08a2e10f97a3ec8fdfb40f5b39a736ed6fe"
+    },
+    {
+      "path": "weights/h3/minimax_h3_video_vae_fp16.safetensors",
+      "bytes": 5207808496,
+      "sha256": "7c1f131492e7eddacaac9069a61b81bdd39de5cc96561e677c5eab1cdce5e522"
+    },
+    {
+      "path": "weights/h3/qwen3vl_32b_minimax_h3_bf16.safetensors",
+      "bytes": 51506295256,
+      "sha256": "600d567f6a9629c8574e8e7041b199bdd9c59a986afa7906910a81919610607d"
+    },
+    {
+      "path": "weights/pi3x/config.json",
+      "bytes": 44,
+      "sha256": "0e7d23382f8dc98b6eb15c546a5cb6bfe0021e290d43d72adb0842d57b031967"
+    },
+    {
+      "path": "weights/pi3x/model.safetensors",
+      "bytes": 5440325620,
+      "sha256": "69972d6e1c4492cb4d737a84fe940e357087d81c52f5c9b7c160b49c1f41669a"
+    }
+  ]
+}

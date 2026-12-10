@@ -1,0 +1,28 @@
+{
+  "cpu_offload": false,
+  "seed": 42,
+  "model_evaluations": 50,
+  "sampler": "euler",
+  "shift": 12.0,
+  "extra_cfg": false,
+  "audio_tokens": false,
+  "rgb_control_window_radius": 1,
+  "attention_backend": "sdpa",
+  "precision": "bfloat16",
+  "output_size_wh": [
+    640,
+    640
+  ],
+  "fps": 24,
+  "rgb_dmd_multiplier": 1.0,
+  "rgb_lora_multiplier": 0.8,
+  "body_dmd_multiplier": 0.0,
+  "body_lora_multiplier": 1.0,
+  "lattice_dmd_multiplier": 0.0,
+  "lattice_lora_multiplier": 1.0,
+  "text_dmd_multiplier": 0.0,
+  "text_lora_multiplier": 0.8,
+  "prompt": "crossview. First-person egocentric view.",
+  "token_refiner_dmd_multiplier": 0.0,
+  "qwen_dmd_multiplier": 0.0
+}

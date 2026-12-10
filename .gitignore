@@ -1,0 +1,26 @@
+/weights/*
+!/weights/body-models/
+/weights/body-models/*
+!/weights/body-models/smplx_vert_segmentation.json
+/examples/videos/*
+!/examples/videos/dog-control.mp4
+!/examples/videos/horsejump-high.mp4
+!/examples/videos/parkour.mp4
+/reference/
+/tests/
+/data/
+/outputs/
+/preview/
+/scratch/
+/dist/
+__pycache__/
+*.pyc
+.pytest_cache/
+.cache/
+*.tmp
+
+# Upstream dataset, evaluation, and training scripts kept only in local checkouts.
+/third_party/engine/sam_body4d/models/sam3/scripts/
+/third_party/engine/sam_body4d/models/sam_3d_body/data/scripts/
+/third_party/engine/sam_body4d/scripts/eval/
+/third_party/engine/sam_body4d/models/diffusion_vas/models/Depth_Anything_V2/metric_depth/train.py

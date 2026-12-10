@@ -1,0 +1,46 @@
+# PyTorch3D wheel for Python 3.12, PyTorch 2.10.0 and CUDA 12.8.
+pytorch3d @ https://github.com/astral-sh-build/build-pytorch3d/releases/download/v0.7.9-r1/pytorch3d-0.7.9+cu12.8torch2.10.0cxx11abiTRUE-cp312-cp312-manylinux_2_27_x86_64.whl#sha256=c24fb7b4eceedef44cd88572b947f6b102fae22d73c56529e6c7be285aba2800
+
+# Reconstruction and rendering
+numpy==1.26.4
+scipy==1.12.0
+numba==0.61.2
+opencv-python==4.11.0.86
+av==19.0.2
+eva-decord==0.6.1
+smplx==0.1.28
+roma==1.8.0
+scikit-image
+scikit-learn
+pycocotools
+fvcore
+iopath
+trimesh
+moge @ git+https://github.com/microsoft/MoGe.git@07444410f1e33f402353b99d6ccd26bd31e469e8
+
+# Body4D, SAM3, and H3 inference
+accelerate==1.15.0
+transformers==4.57.3
+huggingface-hub==0.36.0
+diffusers==0.29.1
+safetensors==0.8.0
+einops
+timm
+pytorch-lightning==2.6.6
+wandb
+hydra-core
+yacs
+loguru
+braceexpand
+ftfy
+xxhash
+sentencepiece
+easydict
+voluptuous
+toml
+
+setuptools==78.1.0
+
+# Local Gradio demo
+gradio==6.17.3
+imageio-ffmpeg==0.6.0
