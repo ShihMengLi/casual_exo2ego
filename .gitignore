@@ -1,3 +1,6 @@
+# Ignore a local weights symlink. For a real directory, apply the file rules below.
+/weights
+!/weights/
 /weights/*
 !/weights/body-models/
 /weights/body-models/*

@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Paper-Coming%20soon-d55c5c?style=flat" alt="Paper coming soon">
+  <a href="https://arxiv.org/abs/2612.16424"><img src="https://img.shields.io/badge/Paper-arXiv-d55c5c?style=flat" alt="Paper on arXiv"></a>
    
   <a href="https://casual-exo2ego.github.io/"><img src="https://img.shields.io/badge/Project%20Page-6bbf59?style=flat" alt="Project Page"></a>
 </p>
@@ -196,7 +196,12 @@ See the [third-party notices](licenses/THIRD_PARTY.md) and [dataset licenses and
 
 ```bibtex
 @misc{casualexo2ego,
-  author = {Shih, Meng-Li and Yeh, Yu-Hsuan and Liu, Yu-Lun and Curless, Brian},
-  title = {{Casual Exo2Ego}: From Third-Person Recordings to First-Person Videos}
+      title={Casual Exo2Ego: From Third-Person Recordings to First-Person Videos}, 
+      author={Meng-Li Shih and Yu-Hsuan Yeh and Yu-Lun Liu and Brian Curless},
+      year={2026},
+      eprint={2612.16424},
+      archivePrefix={arXiv},
+      primaryClass={cs.CV},
+      url={https://arxiv.org/abs/2612.16424}, 
 }
 ```
