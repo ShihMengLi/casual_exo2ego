@@ -195,13 +195,10 @@ See the [third-party notices](licenses/THIRD_PARTY.md) and [dataset licenses and
 ## Citation
 
 ```bibtex
-@misc{casualexo2ego,
-      title={Casual Exo2Ego: From Third-Person Recordings to First-Person Videos}, 
-      author={Meng-Li Shih and Yu-Hsuan Yeh and Yu-Lun Liu and Brian Curless},
-      year={2026},
-      eprint={2612.16424},
-      archivePrefix={arXiv},
-      primaryClass={cs.CV},
-      url={https://arxiv.org/abs/2612.16424}, 
+@article{shih2026casual,
+  title={Casual Exo2Ego: From Third-Person Recordings to First-Person Videos},
+  author={Shih, Meng-Li and Yeh, Yu-Hsuan and Liu, Yu-Lun and Curless, Brian},
+  journal={arXiv preprint arXiv:2612.16424},
+  year={2026}
 }
 ```
